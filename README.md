@@ -1,34 +1,56 @@
-PySentinel – System Health Snapshot
+PySentinel – System Health Monitor
 
-Project Overview
+Overview
 
-PySentinel is a Python-based system monitoring tool that provides information about disk usage and folder details.
+PySentinel is a Python-based system monitoring tool that checks disk space, folder size, and large files.
+
+Week 2 – Configurable Checks with Classes
+
+In Week 2, I improved PySentinel by using Python classes and JSON configuration.
 
 Features
 
-- Displays total, used and free disk space.
-- Calculates free disk percentage.
-- Calculates folder size.
-- Finds the top 5 largest files.
-- Displays file sizes in readable units.
-- Saves scan reports in health_log.txt.
-- Displays date and time of each scan.
+- Disk space monitoring
+- Folder size monitoring
+- Large file detection
+- Configurable warning and failure thresholds
+- JSON configuration file
+- Colored status output (OK, WARN, FAIL)
+- Run history saved in history.json
+- Keeps the last 50 runs
+- Failure summary using --summary
+
+Project Files
+
+- checks.py – Contains monitoring check classes.
+- config.py – Loads JSON configuration.
+- config.json – Stores monitoring settings and thresholds.
+- main.py – Runs checks and saves history.
+- history.json – Stores previous results.
+- monitor.py – Original Week 1 monitoring script.
+
+How to Run
+
+Run the monitoring tool:
+
+python main.py
+
+View the failure summary:
+
+python main.py --summary
 
 Technologies Used
 
 - Python
-- os module
-- shutil module
-- datetime module
+- JSON
+- Object-Oriented Programming
+- Python Standard Library
 
-How to Run
+Internship Progress
 
-1. Install Python.
-2. Open the project folder in VS Code.
-3. Open the terminal.
-4. Run: "py monitor.py"
-5. Enter a folder path or press Enter.
+- Completed Week 1: System Health Snapshot.
+- Completed Week 2: Configurable Checks with Classes.
 
 Author
 
-Samiksha Walave
+Samu Walave
