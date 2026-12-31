@@ -1,0 +1,62 @@
+[
+    {
+        "time": "2026-12-31T14:40:44.792943",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "OK",
+                "detail": "Free space: 54.40%"
+            },
+            {
+                "name": "Folder Size",
+                "status": "FAIL",
+                "detail": "Folder size: 35921.99 MB"
+            },
+            {
+                "name": "Large Files",
+                "status": "FAIL",
+                "detail": "Found 5 large files"
+            }
+        ]
+    },
+    {
+        "time": "2026-12-31T15:27:39.630931",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "OK",
+                "detail": "Free space: 54.18%"
+            },
+            {
+                "name": "Folder Size",
+                "status": "OK",
+                "detail": "Folder size: 36929.68 MB"
+            },
+            {
+                "name": "Large Files",
+                "status": "FAIL",
+                "detail": "Found 5 large files"
+            }
+        ]
+    },
+    {
+        "time": "2026-12-31T15:55:23.765050",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "OK",
+                "detail": "Free space: 53.58%"
+            },
+            {
+                "name": "Folder Size",
+                "status": "FAIL",
+                "detail": "Folder size: 37376.37 MB"
+            },
+            {
+                "name": "Large Files",
+                "status": "FAIL",
+                "detail": "Found 5 large files"
+            }
+        ]
+    }
+]
